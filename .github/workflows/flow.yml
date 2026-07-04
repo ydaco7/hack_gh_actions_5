@@ -1,0 +1,15 @@
+name: Comandos Linux
+on: [push]
+
+jobs:
+  comandos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Auditoría e Inspección del Entorno Linux
+        run: |
+          whoami
+          pwd
+          date
+          uname -a
+          echo "Varios comandos en un solo step"
+          ls -la
